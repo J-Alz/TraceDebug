@@ -12,7 +12,8 @@ namespace TraceDebug
 
         public string TraceException(Exception e, string name = "")
         {
-            StringBuilder sb = new StringBuilder($"Exception {name} {DateTime.Now:yyyy-MM-dd HH:mm:ss}\n");
+            StringBuilder sb = new StringBuilder();
+            sb.AppendLine($"Exception {name} {DateTime.Now:yyyy-MM-dd HH:mm:ss}\n");
             sb.AppendLine($"TIPO...{e.GetType().FullName}");
             sb.AppendLine($"MENSAJE...{e.Message}");
             sb.AppendLine($"Pila:{e.StackTrace}");

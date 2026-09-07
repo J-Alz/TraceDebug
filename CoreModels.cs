@@ -120,7 +120,6 @@ namespace TraceDebug
                 if (obj == null) return "ERROR";
 
                 var props = obj.GetType().GetProperties();
-                Console.WriteLine($"CHK → {obj.GetType()}");
                 AddTitles(_sb, obj);
                 string result = TraceProperty(obj, maxis, 0, 0);
                 _sb.Append(result);

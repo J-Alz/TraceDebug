@@ -17,7 +17,6 @@ namespace TraceDebug
         string _path = Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments);
         Dictionary<string,int> maxis = new Dictionary<string, int>();
 
-        string _token { get; set; } = "";
 
         public Core()
         {
@@ -58,7 +57,6 @@ namespace TraceDebug
                 sb.Append($"{new string('\t', tabs)}{n:D4}. |");
                 foreach (var prop in props)
                 {
-                    _token = $"{prop.Name} => {prop.PropertyType}";
                     var type = prop.PropertyType;
                     string result = string.Empty;
 
