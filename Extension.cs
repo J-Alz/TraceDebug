@@ -18,7 +18,7 @@ namespace TraceDebug
         private static void CreateDocument(string name, string content, bool reset)
         {
             Directory.CreateDirectory(_path);
-            string path = Path.Combine(_path, name);
+            string path = Path.Combine(_path, $"{name}.log");
 
             if (reset)
             {
