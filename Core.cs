@@ -71,7 +71,7 @@ namespace TraceDebug
                     var prop = dig.Queue.Dequeue();
 
                     object value = prop.GetValue(obj);
-                    Console.WriteLine(value.GetType());
+                    //Console.WriteLine(value.GetType());
                     if (value is IEnumerable enumerable)
                     {
                         string sec = string.Empty;
